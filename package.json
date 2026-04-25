@@ -1,0 +1,27 @@
+{
+  "name": "celo-clicker-arcade",
+  "version": "0.1.0",
+  "description": "Tap-to-earn clicker game on Celo — Celo mainnet contract",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "lint": "echo 'no linter configured'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brventonbeshers-ship-it/celo-clicker-arcade.git"
+  },
+  "keywords": [
+    "celo",
+    "smart-contracts",
+    "web3",
+    "dapp"
+  ],
+  "author": "brventonbeshers",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/brventonbeshers-ship-it/celo-clicker-arcade/issues"
+  },
+  "homepage": "https://github.com/brventonbeshers-ship-it/celo-clicker-arcade#readme"
+}
